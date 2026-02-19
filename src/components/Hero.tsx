@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Logo from './Logo'
 
 interface HeroProps {
   onEmailSubmit: (email: string) => Promise<void>
@@ -32,6 +33,7 @@ export default function Hero({ onEmailSubmit }: HeroProps) {
     <section className="relative bg-gradient-to-br from-blue-50 to-white py-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center">
+          <Logo />
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             Transform Your Business
             <span className="block text-blue-600 mt-2">With Innovation</span>
